@@ -7,7 +7,7 @@ import { PasswordUI } from "@openauthjs/openauth/ui/password";
 import { z } from "zod";
 
 import colors from "tailwindcss/colors";
-import { db, users_ } from "$lib/server";
+import { db, users_ } from "#lib/server/index.ts";
 import { eq } from "drizzle-orm";
 
 export const subjects = createSubjects({

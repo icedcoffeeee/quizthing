@@ -1,5 +1,5 @@
 import type { Actions, PageServerLoadEvent } from "./$types";
-import { client, removeTokens } from "$lib/server/auth";
+import { client, removeTokens } from "#lib/server/auth.ts";
 import { redirect } from "@sveltejs/kit";
 import { zfd } from "zod-form-data";
 

@@ -1,4 +1,4 @@
-import { ADMIN_EMAIL } from "$env/static/private";
+import { ADMIN_EMAIL } from "$app/env/private";
 import type { LayoutServerLoadEvent } from "./$types";
 
 export async function load({ locals: { user } }: LayoutServerLoadEvent) {

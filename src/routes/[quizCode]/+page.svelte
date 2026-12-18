@@ -3,7 +3,7 @@
   import type { PageProps, SubmitFunction } from "./$types";
   import { invalidateAll } from "$app/navigation";
   import { applyAction, enhance } from "$app/forms";
-  import type { Answer, User } from "$lib/server";
+  import type { Answer, User } from "#lib/server/index.ts";
   import { Pause, X } from "lucide-svelte";
 
   const { data }: PageProps = $props();

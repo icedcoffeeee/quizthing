@@ -3,9 +3,9 @@
   import AddButton from "$com/add-button.svelte";
   import DelButton from "$com/del-button.svelte";
   import type { PageProps } from "./$types";
-  import type { User } from "$lib/server";
+  import type { User } from "#lib/server/index.ts";
   import { ArrowRight, Check, Play, Trash, X } from "lucide-svelte";
-  import { getQuizStatus, clamp, manualFetch } from "$lib";
+  import { getQuizStatus, clamp, manualFetch } from "#lib";
 
   const { data, form }: PageProps = $props();
   const { quiz, questions, answers, users } = $derived(data);

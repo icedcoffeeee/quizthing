@@ -1,6 +1,6 @@
 import type { RequestEvent } from "./$types";
 import { json, redirect } from "@sveltejs/kit";
-import { client, setTokens } from "$lib/server/auth";
+import { client, setTokens } from "#lib/server/auth.ts";
 
 export async function GET({ url, cookies }: RequestEvent) {
   const code = url.searchParams.get("code");

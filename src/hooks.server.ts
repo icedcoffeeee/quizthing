@@ -1,5 +1,5 @@
-import { type Handle } from "@sveltejs/kit";
-import { client, setTokens } from "$lib/server/auth";
+import type { Handle } from "@sveltejs/kit/hooks";
+import { client, setTokens } from "#lib/server/auth.ts";
 import { subjects } from "./auth";
 
 export const handle: Handle = async ({ event, resolve }) => {

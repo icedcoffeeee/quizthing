@@ -2,7 +2,7 @@ import type { Actions, PageServerLoadEvent, RequestEvent } from "./$types";
 import { asc, eq, inArray, sql } from "drizzle-orm";
 import { error, redirect } from "@sveltejs/kit";
 import { zfd } from "zod-form-data";
-import { answers_, db, questions_, quizzes_, users_ } from "$lib/server";
+import { answers_, db, questions_, quizzes_, users_ } from "#lib/server/index.ts";
 
 export async function load({ fetch, parent, params: { quizCode } }: PageServerLoadEvent) {
   let quiz = await db.query.quizzes_.findFirst({ where: eq(quizzes_.code, quizCode) });

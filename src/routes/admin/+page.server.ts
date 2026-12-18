@@ -1,5 +1,5 @@
 import type { Actions } from "./$types";
-import { answers_, db, questions_, quizzes_, users_ } from "$lib/server";
+import { answers_, db, questions_, quizzes_, users_ } from "#lib/server/index.ts";
 import { count, eq, inArray } from "drizzle-orm";
 import { zfd } from "zod-form-data";
 

@@ -1,6 +1,14 @@
 import type { Actions, PageServerLoadEvent, RequestEvent } from "./$types";
 import { and, asc, eq, gt, gte, inArray, lt, lte, sql } from "drizzle-orm";
-import { answers_, db, questions_, quizzes_, users_, type Question, type Quiz } from "$lib/server";
+import {
+  answers_,
+  db,
+  questions_,
+  quizzes_,
+  users_,
+  type Question,
+  type Quiz,
+} from "#lib/server/index.ts";
 import { error, redirect } from "@sveltejs/kit";
 import { zfd } from "zod-form-data";
 
